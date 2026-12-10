@@ -162,7 +162,7 @@ def _load_hf_model_and_tokenizer(model_path: str, *, local_files_only: bool) -> 
         if torch.cuda.is_available()
         else ("mps" if torch.backends.mps.is_available() else "cpu")
     )
-    dtype = torch.bfloat16 if device.startswith("cuda") else torch.float32
+    dtype = torch.bfloat16 if device.startswith("cuda") else (torch.float16 if device == "mps" else torch.float32)
 
     tokenizer = AutoTokenizer.from_pretrained(model_path, local_files_only=local_files_only)
     # Left padding ensures index -1 is always the final prefix token ('{"decision": "') for every row.
