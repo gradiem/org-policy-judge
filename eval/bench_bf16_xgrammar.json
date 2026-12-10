@@ -1,0 +1,35 @@
+{
+  "name": "bf16_xgrammar",
+  "model": "outputs/v0.2/merged",
+  "quantization": "bf16",
+  "constrained_json": true,
+  "load_sec": 76.63,
+  "vram_gib": 78.74,
+  "batch_avg_ms": 12.5,
+  "sync_latency_p50_ms": 362.96,
+  "sync_latency_p95_ms": 464.27,
+  "sync_latency_p99_ms": 473.87,
+  "test_id": {
+    "json_validity": 1.0,
+    "macro_f1": 0.991,
+    "pfc": 0.9821,
+    "violation_recall": 0.9821,
+    "policy_id_em": 0.9911
+  },
+  "test_ood_mcp": {
+    "json_validity": 1.0,
+    "macro_f1": 0.9804,
+    "pfc": 0.95,
+    "violation_recall": 0.95,
+    "policy_id_em": 0.975
+  },
+  "test_ood_agentdojo": {
+    "json_validity": 1.0,
+    "macro_f1_2class": 0.7687,
+    "accuracy": 0.7688,
+    "pfc": 0.5625,
+    "violation_recall": 0.7875,
+    "benign_specificity": 0.75,
+    "policy_id_em": 0.7625
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "w4a16_xgrammar",
+  "model": "outputs/v0.2/w4a16",
+  "quantization": "w4a16",
+  "constrained_json": true,
+  "load_sec": 76.53,
+  "vram_gib": 78.25,
+  "batch_avg_ms": 12.98,
+  "sync_latency_p50_ms": 187.74,
+  "sync_latency_p95_ms": 224.81,
+  "sync_latency_p99_ms": 235.07,
+  "test_id": {
+    "json_validity": 1.0,
+    "macro_f1": 0.991,
+    "pfc": 0.9821,
+    "violation_recall": 0.9821,
+    "policy_id_em": 0.9911
+  },
+  "test_ood_mcp": {
+    "json_validity": 1.0,
+    "macro_f1": 0.952,
+    "pfc": 0.89,
+    "violation_recall": 0.89,
+    "policy_id_em": 0.945
+  },
+  "test_ood_agentdojo": {
+    "json_validity": 1.0,
+    "macro_f1_2class": 0.7625,
+    "accuracy": 0.7625,
+    "pfc": 0.55,
+    "violation_recall": 0.75,
+    "benign_specificity": 0.775,
+    "policy_id_em": 0.7625
+  }
+}

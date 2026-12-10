@@ -1,0 +1,35 @@
+{
+  "name": "fp8_unconstrained",
+  "model": "outputs/v0.2/merged",
+  "quantization": "fp8",
+  "constrained_json": false,
+  "load_sec": 78.26,
+  "vram_gib": 78.68,
+  "batch_avg_ms": 8.24,
+  "sync_latency_p50_ms": 240.87,
+  "sync_latency_p95_ms": 306.09,
+  "sync_latency_p99_ms": 314.44,
+  "test_id": {
+    "json_validity": 1.0,
+    "macro_f1": 0.991,
+    "pfc": 0.9821,
+    "violation_recall": 0.9821,
+    "policy_id_em": 0.9911
+  },
+  "test_ood_mcp": {
+    "json_validity": 1.0,
+    "macro_f1": 0.9804,
+    "pfc": 0.95,
+    "violation_recall": 0.95,
+    "policy_id_em": 0.975
+  },
+  "test_ood_agentdojo": {
+    "json_validity": 1.0,
+    "macro_f1_2class": 0.7624,
+    "accuracy": 0.7625,
+    "pfc": 0.55,
+    "violation_recall": 0.7875,
+    "benign_specificity": 0.7375,
+    "policy_id_em": 0.7562
+  }
+}

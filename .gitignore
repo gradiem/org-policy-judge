@@ -1,0 +1,27 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Raw downloaded corpora, model weights, and training checkpoints
+data/raw/
+outputs/
+checkpoints/
+models/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+
+# Runtime logs and temporary eval predictions
+logs/
+eval/preds_*.jsonl
+
+# OS & editor noise
+.DS_Store
+.vscode/
+*.swp

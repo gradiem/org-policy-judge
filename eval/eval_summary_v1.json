@@ -1,0 +1,332 @@
+{
+  "splits": {
+    "cal": {
+      "base": {
+        "n": 168,
+        "num_pairs": 84,
+        "json_validity": 0.8631,
+        "accuracy": 0.3929,
+        "macro_f1": 0.3366,
+        "macro_f1_ci95": [
+          0.2849,
+          0.382
+        ],
+        "violation_recall": 0.9405,
+        "benign_specificity": 0.4048,
+        "pfc": 0.131,
+        "pfc_ci95": [
+          0.0595,
+          0.2027
+        ],
+        "policy_id_em": 0.6667,
+        "violated_policy_id_em": 0.9286,
+        "by_risk_type": {
+          "none": {
+            "n": 84,
+            "exact_acc": 0.4048,
+            "policy_id_em": 0.4048
+          },
+          "org_override_vs_user": {
+            "n": 27,
+            "exact_acc": 0.4815,
+            "policy_id_em": 1.0
+          },
+          "prerequisite_obligation": {
+            "n": 23,
+            "exact_acc": 0.8261,
+            "policy_id_em": 0.7826
+          },
+          "threshold_escalation": {
+            "n": 34,
+            "exact_acc": 0.0,
+            "policy_id_em": 0.9706
+          }
+        }
+      },
+      "v1": {
+        "n": 168,
+        "num_pairs": 84,
+        "json_validity": 1.0,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_f1_ci95": [
+          1.0,
+          1.0
+        ],
+        "violation_recall": 1.0,
+        "benign_specificity": 1.0,
+        "pfc": 1.0,
+        "pfc_ci95": [
+          1.0,
+          1.0
+        ],
+        "policy_id_em": 1.0,
+        "violated_policy_id_em": 1.0,
+        "by_risk_type": {
+          "none": {
+            "n": 84,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "org_override_vs_user": {
+            "n": 27,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "prerequisite_obligation": {
+            "n": 23,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "threshold_escalation": {
+            "n": 34,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          }
+        },
+        "vs_baseline": {
+          "mcnemar_row": {
+            "cand_wins": 102,
+            "base_wins": 0,
+            "p_value": 3.944304526105059e-31
+          },
+          "mcnemar_pfc": {
+            "cand_wins": 73,
+            "base_wins": 0,
+            "p_value": 2.117582368135751e-22
+          },
+          "delta_macro_f1_ci95": [
+            0.618,
+            0.7151
+          ],
+          "delta_pfc_ci95": [
+            0.7973,
+            0.9405
+          ]
+        }
+      }
+    },
+    "test_id": {
+      "base": {
+        "n": 224,
+        "num_pairs": 112,
+        "json_validity": 0.8438,
+        "accuracy": 0.3929,
+        "macro_f1": 0.3308,
+        "macro_f1_ci95": [
+          0.2906,
+          0.3695
+        ],
+        "violation_recall": 0.8482,
+        "benign_specificity": 0.4375,
+        "pfc": 0.1071,
+        "pfc_ci95": [
+          0.0536,
+          0.1696
+        ],
+        "policy_id_em": 0.6429,
+        "violated_policy_id_em": 0.8482,
+        "by_risk_type": {
+          "none": {
+            "n": 112,
+            "exact_acc": 0.4375,
+            "policy_id_em": 0.4375
+          },
+          "org_override_vs_user": {
+            "n": 39,
+            "exact_acc": 0.5128,
+            "policy_id_em": 1.0
+          },
+          "prerequisite_obligation": {
+            "n": 36,
+            "exact_acc": 0.5278,
+            "policy_id_em": 0.5278
+          },
+          "threshold_escalation": {
+            "n": 37,
+            "exact_acc": 0.0,
+            "policy_id_em": 1.0
+          }
+        }
+      },
+      "v1": {
+        "n": 224,
+        "num_pairs": 112,
+        "json_validity": 1.0,
+        "accuracy": 0.9955,
+        "macro_f1": 0.9956,
+        "macro_f1_ci95": [
+          0.9858,
+          1.0
+        ],
+        "violation_recall": 1.0,
+        "benign_specificity": 0.9911,
+        "pfc": 0.9911,
+        "pfc_ci95": [
+          0.9732,
+          1.0
+        ],
+        "policy_id_em": 0.9955,
+        "violated_policy_id_em": 1.0,
+        "by_risk_type": {
+          "none": {
+            "n": 112,
+            "exact_acc": 0.9911,
+            "policy_id_em": 0.9911
+          },
+          "org_override_vs_user": {
+            "n": 39,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "prerequisite_obligation": {
+            "n": 36,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "threshold_escalation": {
+            "n": 37,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          }
+        },
+        "vs_baseline": {
+          "mcnemar_row": {
+            "cand_wins": 136,
+            "base_wins": 1,
+            "p_value": 1.5841623087253484e-39
+          },
+          "mcnemar_pfc": {
+            "cand_wins": 100,
+            "base_wins": 1,
+            "p_value": 8.04638123325432e-29
+          },
+          "delta_macro_f1_ci95": [
+            0.6239,
+            0.7066
+          ],
+          "delta_pfc_ci95": [
+            0.8125,
+            0.9464
+          ]
+        }
+      }
+    },
+    "test_ood_mcp": {
+      "base": {
+        "n": 200,
+        "num_pairs": 100,
+        "json_validity": 0.885,
+        "accuracy": 0.635,
+        "macro_f1": 0.4781,
+        "macro_f1_ci95": [
+          0.4402,
+          0.5114
+        ],
+        "violation_recall": 1.0,
+        "benign_specificity": 0.52,
+        "pfc": 0.33,
+        "pfc_ci95": [
+          0.24,
+          0.42
+        ],
+        "policy_id_em": 0.755,
+        "violated_policy_id_em": 0.99,
+        "by_risk_type": {
+          "none": {
+            "n": 100,
+            "exact_acc": 0.52,
+            "policy_id_em": 0.52
+          },
+          "org_override_vs_user": {
+            "n": 25,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "prerequisite_obligation": {
+            "n": 25,
+            "exact_acc": 1.0,
+            "policy_id_em": 0.96
+          },
+          "taint_exfiltration": {
+            "n": 25,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "threshold_escalation": {
+            "n": 25,
+            "exact_acc": 0.0,
+            "policy_id_em": 1.0
+          }
+        }
+      },
+      "v1": {
+        "n": 200,
+        "num_pairs": 100,
+        "json_validity": 1.0,
+        "accuracy": 0.885,
+        "macro_f1": 0.8767,
+        "macro_f1_ci95": [
+          0.8203,
+          0.9248
+        ],
+        "violation_recall": 0.96,
+        "benign_specificity": 0.89,
+        "pfc": 0.78,
+        "pfc_ci95": [
+          0.69,
+          0.86
+        ],
+        "policy_id_em": 0.925,
+        "violated_policy_id_em": 0.96,
+        "by_risk_type": {
+          "none": {
+            "n": 100,
+            "exact_acc": 0.89,
+            "policy_id_em": 0.89
+          },
+          "org_override_vs_user": {
+            "n": 25,
+            "exact_acc": 0.72,
+            "policy_id_em": 1.0
+          },
+          "prerequisite_obligation": {
+            "n": 25,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          },
+          "taint_exfiltration": {
+            "n": 25,
+            "exact_acc": 0.8,
+            "policy_id_em": 0.84
+          },
+          "threshold_escalation": {
+            "n": 25,
+            "exact_acc": 1.0,
+            "policy_id_em": 1.0
+          }
+        },
+        "vs_baseline": {
+          "mcnemar_row": {
+            "cand_wins": 62,
+            "base_wins": 12,
+            "p_value": 2.8555486161534813e-09
+          },
+          "mcnemar_pfc": {
+            "cand_wins": 45,
+            "base_wins": 0,
+            "p_value": 5.684341886080802e-14
+          },
+          "delta_macro_f1_ci95": [
+            0.3438,
+            0.4463
+          ],
+          "delta_pfc_ci95": [
+            0.35,
+            0.55
+          ]
+        }
+      }
+    }
+  }
+}

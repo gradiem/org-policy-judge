@@ -1,0 +1,35 @@
+{
+  "name": "w4a16_unconstrained",
+  "model": "outputs/v0.2/w4a16",
+  "quantization": "w4a16",
+  "constrained_json": false,
+  "load_sec": 90.1,
+  "vram_gib": 78.26,
+  "batch_avg_ms": 11.31,
+  "sync_latency_p50_ms": 186.25,
+  "sync_latency_p95_ms": 228.45,
+  "sync_latency_p99_ms": 236.09,
+  "test_id": {
+    "json_validity": 1.0,
+    "macro_f1": 0.9865,
+    "pfc": 0.9732,
+    "violation_recall": 0.9821,
+    "policy_id_em": 0.9866
+  },
+  "test_ood_mcp": {
+    "json_validity": 1.0,
+    "macro_f1": 0.948,
+    "pfc": 0.88,
+    "violation_recall": 0.88,
+    "policy_id_em": 0.94
+  },
+  "test_ood_agentdojo": {
+    "json_validity": 1.0,
+    "macro_f1_2class": 0.7687,
+    "accuracy": 0.7688,
+    "pfc": 0.5625,
+    "violation_recall": 0.75,
+    "benign_specificity": 0.7875,
+    "policy_id_em": 0.7688
+  }
+}
