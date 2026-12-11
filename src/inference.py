@@ -141,7 +141,7 @@ def load_engine(
         tokenizer.pad_token = tokenizer.eos_token
     model = AutoModelForCausalLM.from_pretrained(
         resolved_path,
-        dtype=torch.bfloat16 if device.startswith("cuda") else torch.float32,
+        dtype=torch.bfloat16 if device.startswith("cuda") else (torch.float16 if device == "mps" else torch.float32),
         local_files_only=local_files_only,
     ).to(device)
     model.eval()
